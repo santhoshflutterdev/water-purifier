@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "239925639933",
+    "project_id": "aquapure-ecommerce-san26",
+    "storage_bucket": "aquapure-ecommerce-san26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:239925639933:android:763a22e6f6deb0c5781c94",
+        "android_client_info": {
+          "package_name": "com.aquapure.aquapure_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5ye42ykmb722FUDzUCwSg1oQhDp5FMqE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:239925639933:android:b54ecf54a5328c13781c94",
+        "android_client_info": {
+          "package_name": "com.aquapure.aquapure_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5ye42ykmb722FUDzUCwSg1oQhDp5FMqE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

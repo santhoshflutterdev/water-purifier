@@ -1,0 +1,8 @@
+name: aquapure_shared
+description: Shared pure-Dart models, constants, and validators for AquaPure E-Commerce.
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: ^3.10.0
+

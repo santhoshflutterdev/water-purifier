@@ -1,0 +1,12 @@
+name: aquapure_scripts
+description: Dart database seeding scripts for AquaPure Firestore.
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  aquapure_shared:
+    path: ../shared
+  http: ^1.3.0

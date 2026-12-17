@@ -1,0 +1,28 @@
+# Build & tool artifacts
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub-cache/
+**/.pub/
+**/.gradle/
+**/local.properties
+**/.idea/
+**/*.iml
+.DS_Store
+
+# Binaries
+*.apk
+*.aab
+*.ipa
+
+# Firebase hosting copied output & cache
+**/.firebase/
+firebase/hosting_web/
+scripts/seeded_catalog.json
+
+# Environment / secrets
+.env
+*.key
+*service-account*.json

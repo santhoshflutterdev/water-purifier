@@ -1,0 +1,11 @@
+name: aquapure_backend
+description: Secure server-side Dart backend for Razorpay signature verification & FCM push notifications.
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  crypto: ^3.0.6
+  http: ^1.3.0
